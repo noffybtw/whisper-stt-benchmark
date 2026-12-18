@@ -1,0 +1,12 @@
+.........                                                                [100%]
+=========================== short test summary info ============================
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_1_one_substituted_word_in_ten_gives_wer_one_tenth_exactly
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_1_the_stored_row_value_is_one_tenth_too
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_2_an_empty_hypothesis_gives_wer_one_and_is_counted_not_skipped
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_2_the_report_keeps_the_empty_clip_and_says_so
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_3_ids_shifted_by_one_are_refused_with_exit_2_not_averaged[ids]
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_3_ids_shifted_by_one_are_refused_with_exit_2_not_averaged[references]
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_3_ids_shifted_by_one_are_refused_with_exit_2_not_averaged[rows]
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_3_ids_shifted_by_one_are_refused_with_exit_2_not_averaged[ids-one-fewer]
+PASSED tests/unit/test_bad_samples.py::test_bad_sample_3_a_hypothesis_file_shifted_against_the_committed_references
+9 passed in 1.86s

@@ -1,0 +1,1 @@
+md5 ok; extracted to <dest>/LibriSpeech/test-clean
