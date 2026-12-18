@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.env*
+results/tmp/
+.hypothesis/
+out/
+cache/
+*.db
+*.sqlite
+# no audio in the repository: the demo and the measurement read the extracted corpus
+*.flac

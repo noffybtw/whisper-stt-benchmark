@@ -1,0 +1,3 @@
+# untimed warm-up clip
+# rule: stt_bench/pick.py (seed stt-bench-1218); recomputed by `python -m stt_bench pick --check`
+4970-29095-0022
